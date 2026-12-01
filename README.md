@@ -74,8 +74,9 @@ mw-build/BWIKI/
 | `ftp_push.py` | InfinityFree FTP 分块上传（STOR 16 字节种子 → APPE 1KB 分块 → 下载字节级校验），支持 `本地=远端` 多组与删除 |
 | `cdp.py` | 零依赖 Chrome DevTools Protocol 客户端（纯 socket WebSocket），用于 headless 截图、触摸事件、DOM 断言 |
 | `q_custom_pages.py` | 走 `api.php edit` 创建 / 更新 `MediaWiki:BWIKI.css|BWIKI.js` 并验证注入位置 |
-| `manage_test_wiki.py` | 站点常规 API 操作（登录、建页等），凭据读环境变量 |
-| `build_bundle.py` / `snap.py` | 构建静态资源包 / 页面快照 |
+| `manage_test_wiki.py` | 站点常规 API 操作（`list` 列页面 / `configure` 重置 Sidebar、首页、Common.* ），凭据读 `.secrets.env` |
+| `css_usage.py` | 实测各样式表真实使用率：遍历 CSSOM，逐条 selector 对 10 类页面 DOM 比对，输出规则/字节命中率 |
+| `css_usage_probe.py` | 上者的选择器级明细（哪个选择器在哪些页面命中） |
 
 凭据统一放在 `mw-build/.secrets.env`（**已被 `.gitignore` 排除**）：
 

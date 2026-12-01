@@ -14,8 +14,6 @@ mw-build/*
 !mw-build/ftp_push.py
 !mw-build/q_custom_pages.py
 !mw-build/manage_test_wiki.py
-!mw-build/build_bundle.py
-!mw-build/snap.py
 !mw-build/css_usage.py
 !mw-build/css_usage_probe.py
 
