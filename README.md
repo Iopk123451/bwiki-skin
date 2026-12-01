@@ -78,6 +78,10 @@ mw-build/BWIKI/
 | `css_usage.py` | 实测各样式表真实使用率：遍历 CSSOM，逐条 selector 对 10 类页面 DOM 比对，输出规则/字节命中率 |
 | `css_usage_probe.py` | 上者的选择器级明细（哪个选择器在哪些页面命中） |
 
+`mw-build/` 除上表脚本外只保留两样不入库的东西：`.secrets.env`（凭据）与
+`LocalSettings.server.php`（服务器 `LocalSettings.php` 的权威本地副本，改配置前先对齐这里）。
+调试用的浏览器 profile、页面快照、临时 PHP 探测脚本都属于一次性产物，用完即删。
+
 凭据统一放在 `mw-build/.secrets.env`（**已被 `.gitignore` 排除**）：
 
 ```
