@@ -20,14 +20,15 @@ use MediaWiki\MediaWikiServices;
  */
 class HookHandler {
 
-	private const BUNDLE_VERSION = '22';
+	private const BUNDLE_VERSION = '23';
 
 	private const BUNDLE_FILES = [
 		'bootstrap.min.css',
 		'rank-buddle.css',
 		'vector.css',
 		'styles.css',
-		'toapp-buddle.css',
+		// toapp-buddle.css removed: it only styled the app-download bar,
+		// which this skin never renders (0 matching rules in every page type).
 		'pluginsCommon-buddle.css',
 	];
 

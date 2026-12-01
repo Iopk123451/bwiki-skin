@@ -16,6 +16,8 @@ mw-build/*
 !mw-build/manage_test_wiki.py
 !mw-build/build_bundle.py
 !mw-build/snap.py
+!mw-build/css_usage.py
+!mw-build/css_usage_probe.py
 
 # ---- 构建产物与旧原型 ----
 outputs/
